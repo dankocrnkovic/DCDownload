@@ -1,0 +1,14 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# local Claude Code settings and private notes (NAS address, domain)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Node (the project has no dependencies, but just in case)
+node_modules/
+npm-debug.log*
