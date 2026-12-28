@@ -1,5 +1,7 @@
 # DC Download
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/dankocrnkovic)
+
 A simple, modern, dark-themed, mobile-first interface for **qBittorrent**, installable as an app (PWA).
 It runs as qBittorrent's *alternative WebUI*, so it needs no extra container or server.
 
